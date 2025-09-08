@@ -1,0 +1,35 @@
+{
+  "connections": {},
+  "last_connection": {
+    "type": "local",
+    "name": ""
+  },
+  "organization": {
+    "recursive": true,
+    "move_files": true,
+    "create_structure": true,
+    "auto_categorize": true,
+    "prompt_on_conflicts": true,
+    "prompt_on_duplicates": true
+  },
+  "categories": {
+    "auto_save": true,
+    "backup_on_changes": true
+  },
+  "duplicate_detection": {
+    "enabled": true,
+    "hash_algorithm": "sha256",
+    "auto_cleanup": false
+  },
+  "ui": {
+    "theme": "default",
+    "window_size": "900x700",
+    "auto_refresh": true,
+    "log_level": "INFO"
+  },
+  "paths": {
+    "last_source": "/home/jason/TestBooks",
+    "last_destination": "/home/jason/TestBooks",
+    "default_organization_root": ""
+  }
+}

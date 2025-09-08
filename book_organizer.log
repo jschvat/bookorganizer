@@ -1,0 +1,672 @@
+2025-09-07 14:24:24,904 - INFO - Authentication with remote machine "MINISERVER.LOCAL" for user "jason" will be using NTLM v2 authentication (with extended security)
+2025-09-07 14:24:24,933 - INFO - Now switching over to SMB2 protocol communication
+2025-09-07 14:24:24,933 - INFO - SMB2 dialect negotiation successful
+2025-09-07 14:24:24,934 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'8b5fd9f38b8a7cc5'"
+2025-09-07 14:24:24,934 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'8b5fd9f38b8a7cc5'"
+2025-09-07 14:24:24,935 - INFO - Server supports SMB signing
+2025-09-07 14:24:24,935 - INFO - SMB signing deactivated. SMB messages will NOT be signed.
+2025-09-07 14:24:24,964 - INFO - Authentication (on SMB2) successful!
+2025-09-07 14:24:27,697 - INFO - Authentication with remote machine "MINISERVER.LOCAL" for user "jason" will be using NTLM v2 authentication (with extended security)
+2025-09-07 14:24:27,727 - INFO - Now switching over to SMB2 protocol communication
+2025-09-07 14:24:27,727 - INFO - SMB2 dialect negotiation successful
+2025-09-07 14:24:27,728 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'002cc1f007c9e228'"
+2025-09-07 14:24:27,728 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'002cc1f007c9e228'"
+2025-09-07 14:24:27,729 - INFO - Server supports SMB signing
+2025-09-07 14:24:27,729 - INFO - SMB signing deactivated. SMB messages will NOT be signed.
+2025-09-07 14:24:27,759 - INFO - Authentication (on SMB2) successful!
+2025-09-07 14:48:04,012 - INFO - Authentication with remote machine "MINISERVER.LOCAL" for user "jason" will be using NTLM v2 authentication (with extended security)
+2025-09-07 14:48:04,039 - INFO - Now switching over to SMB2 protocol communication
+2025-09-07 14:48:04,040 - INFO - SMB2 dialect negotiation successful
+2025-09-07 14:48:04,041 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'38096b11dc8315c3'"
+2025-09-07 14:48:04,041 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'38096b11dc8315c3'"
+2025-09-07 14:48:04,041 - INFO - Server supports SMB signing
+2025-09-07 14:48:04,041 - INFO - SMB signing deactivated. SMB messages will NOT be signed.
+2025-09-07 14:48:04,067 - INFO - Authentication (on SMB2) successful!
+2025-09-07 14:48:07,744 - INFO - Authentication with remote machine "MINISERVER.LOCAL" for user "jason" will be using NTLM v2 authentication (with extended security)
+2025-09-07 14:48:07,770 - INFO - Now switching over to SMB2 protocol communication
+2025-09-07 14:48:07,770 - INFO - SMB2 dialect negotiation successful
+2025-09-07 14:48:07,771 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'99aa60b319ab2ec6'"
+2025-09-07 14:48:07,771 - INFO - Performing NTLMv2 authentication (on SMB2) with server challenge "b'99aa60b319ab2ec6'"
+2025-09-07 14:48:07,771 - INFO - Server supports SMB signing
+2025-09-07 14:48:07,771 - INFO - SMB signing deactivated. SMB messages will NOT be signed.
+2025-09-07 14:48:07,819 - INFO - Authentication (on SMB2) successful!
+2025-09-07 14:48:40,750 - INFO - Connected (version 2.0, client OpenSSH_9.6p1)
+2025-09-07 14:48:40,843 - INFO - Authentication (publickey) failed.
+2025-09-07 14:48:40,855 - INFO - Authentication (publickey) failed.
+2025-09-07 14:48:40,894 - INFO - Authentication (password) successful!
+2025-09-07 14:48:41,389 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-09-07 14:48:41,389 - INFO - [chan 0] sftp session closed.
+2025-09-07 14:48:44,066 - INFO - Connected (version 2.0, client OpenSSH_9.6p1)
+2025-09-07 14:48:44,134 - INFO - Authentication (publickey) failed.
+2025-09-07 14:48:44,145 - INFO - Authentication (publickey) failed.
+2025-09-07 14:48:44,185 - INFO - Authentication (password) successful!
+2025-09-07 14:48:44,300 - INFO - [chan 0] Opened sftp connection (server version 3)
+2025-09-07 19:57:18,897 - INFO - Starting organization from /home/jason/TestBooks to /home/jason/TestBooks
+2025-09-07 19:57:18,899 - INFO - Found 67 ebook files to process
+2025-09-07 19:57:18,899 - INFO - Processing: 1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf
+2025-09-07 19:57:18,917 - INFO - Moved: 1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf -> Programming/Go
+2025-09-07 19:57:18,918 - INFO - Processing: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf
+2025-09-07 19:57:18,933 - INFO - Attempting online lookup for: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf
+2025-09-07 19:57:18,933 - INFO - Looking up book: Exotic Pet Behavior Birds, Reptiles, and Small Mammals
+2025-09-07 19:57:19,360 - INFO - Found book info via Google Books: Exotic Pet Behavior
+2025-09-07 19:57:19,360 - INFO - Looking up book: Exotic Pet Behavior Birds, Reptiles, and Small Mammals
+2025-09-07 19:57:20,206 - INFO - Found book info via Google Books: Exotic Pet Behavior
+2025-09-07 19:57:20,222 - INFO - Moved: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf -> Uncategorized
+2025-09-07 19:57:20,223 - INFO - Processing: Beginning_c++_20.pdf
+2025-09-07 19:57:20,231 - INFO - Attempting online lookup for: Beginning_c++_20.pdf
+2025-09-07 19:57:20,231 - INFO - Looking up book: Beginning c++ 20
+2025-09-07 19:57:21,423 - INFO - Found book info via Google Books: Beginning C++20
+2025-09-07 19:57:21,423 - INFO - Online lookup suggested category: Programming/General
+2025-09-07 19:57:21,424 - INFO -   Online info: Beginning C++20 by Ivor Horton, Peter Van Weert
+2025-09-07 19:57:21,433 - INFO - Moved: Beginning_c++_20.pdf -> Programming/General
+2025-09-07 19:57:21,434 - INFO - Processing: codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs.pdf
+2025-09-07 19:57:21,436 - INFO - Moved: codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs.pdf -> Programming/JavaScript
+2025-09-07 19:57:21,436 - INFO - Processing: Seagate - Checkout.pdf
+2025-09-07 19:57:21,437 - INFO - Attempting online lookup for: Seagate - Checkout.pdf
+2025-09-07 19:57:21,437 - INFO - Looking up book: Seagate Checkout
+2025-09-07 19:57:22,576 - INFO - Found book info via Google Books: Seagate Info
+2025-09-07 19:57:22,577 - INFO - Looking up book: Seagate Checkout
+2025-09-07 19:57:23,352 - INFO - Found book info via Google Books: Seagate Info
+2025-09-07 19:57:23,352 - INFO - Moved: Seagate - Checkout.pdf -> Uncategorized
+2025-09-07 19:57:23,353 - INFO - Processing: [MS-SMB2]-230920.pdf
+2025-09-07 19:57:23,361 - INFO - Attempting online lookup for: [MS-SMB2]-230920.pdf
+2025-09-07 19:57:23,361 - INFO - Looking up book: 20
+2025-09-07 19:57:24,238 - INFO - Found book info via Google Books: Ballerina Numbers Practice
+2025-09-07 19:57:24,238 - INFO - Looking up book: 20
+2025-09-07 19:57:25,259 - INFO - Found book info via Google Books: Ballerina Numbers Practice
+2025-09-07 19:57:25,267 - INFO - Moved: [MS-SMB2]-230920.pdf -> Uncategorized
+2025-09-07 19:57:25,268 - INFO - Processing: Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library).pdf
+2025-09-07 19:57:25,278 - INFO - Moved: Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library).pdf -> Design/Graphic Design
+2025-09-07 19:57:25,279 - INFO - Processing: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf
+2025-09-07 19:57:25,284 - INFO - Attempting online lookup for: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf
+2025-09-07 19:57:25,284 - INFO - Looking up book: Pet bird diseases and care
+2025-09-07 19:57:26,360 - INFO - Found book info via Google Books: Pet bird diseases and care
+2025-09-07 19:57:26,360 - INFO - Online lookup suggested category: Non-Fiction/History
+2025-09-07 19:57:26,360 - INFO -   Online info: Pet bird diseases and care by Indranil Samanta, Samiran Bandyopadhyay
+2025-09-07 19:57:26,366 - INFO - Moved: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf -> Non-Fiction/History
+2025-09-07 19:57:26,368 - INFO - Processing: C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf
+2025-09-07 19:57:26,370 - INFO - Moved: C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf -> Programming/Python
+2025-09-07 19:57:26,371 - INFO - Processing: c++20 for Lazy Programmers.pdf
+2025-09-07 19:57:26,389 - INFO - Moved: c++20 for Lazy Programmers.pdf -> Programming/C++
+2025-09-07 19:57:26,390 - INFO - Processing: Beginning Functional Javascript.epub
+2025-09-07 19:57:26,393 - INFO - Moved: Beginning Functional Javascript.epub -> Programming/JavaScript
+2025-09-07 19:57:26,394 - INFO - Processing: Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library).pdf
+2025-09-07 19:57:26,494 - INFO - Moved: Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library).pdf -> Reference/Manuals
+2025-09-07 19:57:26,495 - INFO - Processing: Concurrency in Go.pdf
+2025-09-07 19:57:26,499 - INFO - Attempting online lookup for: Concurrency in Go.pdf
+2025-09-07 19:57:26,499 - INFO - Looking up book: Concurrency in Go
+2025-09-07 19:57:27,224 - INFO - Found book info via Google Books: Concurrency in Go
+2025-09-07 19:57:27,225 - INFO - Looking up book: Concurrency in Go
+2025-09-07 19:57:28,212 - INFO - Found book info via Google Books: Concurrency in Go
+2025-09-07 19:57:28,216 - INFO - Moved: Concurrency in Go.pdf -> Uncategorized
+2025-09-07 19:57:28,217 - INFO - Processing: c++ - Template detects if T is pointer or class - Stack Overflow.pdf
+2025-09-07 19:57:28,219 - INFO - Moved: c++ - Template detects if T is pointer or class - Stack Overflow.pdf -> Programming/C
+2025-09-07 19:57:28,220 - INFO - Processing: BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library).pdf
+2025-09-07 19:57:28,781 - INFO - Moved: BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library).pdf -> Reference/Manuals
+2025-09-07 19:57:28,782 - INFO - Processing: 9781788993197-LEARNING_LINUX_SHELL_SCRIPTING_SECOND_EDITION.pdf
+2025-09-07 19:57:28,789 - INFO - Moved: 9781788993197-LEARNING_LINUX_SHELL_SCRIPTING_SECOND_EDITION.pdf -> Design/General
+2025-09-07 19:57:28,790 - INFO - Processing: Hand-Rearing Birds (Laurie Gage, Rebecca Duerr) (Z-Library).pdf
+2025-09-07 19:57:28,795 - INFO - Attempting online lookup for: Hand-Rearing Birds (Laurie Gage, Rebecca Duerr) (Z-Library).pdf
+2025-09-07 19:57:28,795 - INFO - Looking up book: Hand Rearing Birds
+2025-09-07 19:57:29,252 - INFO - Found book info via Google Books: Hand-Rearing Birds
+2025-09-07 19:57:29,252 - INFO - Online lookup suggested category: Reference/General
+2025-09-07 19:57:29,254 - INFO -   Online info: Hand-Rearing Birds by Rebecca S. Duerr, Laurie J. Gage
+2025-09-07 19:57:29,259 - INFO - Moved: Hand-Rearing Birds (Laurie Gage, Rebecca Duerr) (Z-Library).pdf -> Reference/General
+2025-09-07 19:57:29,260 - INFO - Processing: Basic Pharmacokinetics and Pharmacodynamics An Integrated Textbook and Computer Simulations (Sara E. Rosenbaum) (Z-Library).pdf
+2025-09-07 19:57:29,288 - INFO - Moved: Basic Pharmacokinetics and Pharmacodynamics An Integrated Textbook and Computer Simulations (Sara E. Rosenbaum) (Z-Library).pdf -> Reference/Textbooks
+2025-09-07 19:57:29,289 - INFO - Processing: software installation - Sketchup was unable to initialize OpenGL - Ask Ubuntu.pdf
+2025-09-07 19:57:29,290 - INFO - Moved: software installation - Sketchup was unable to initialize OpenGL - Ask Ubuntu.pdf -> Programming/Game Development
+2025-09-07 19:57:29,291 - INFO - Processing: 9781839214110-NODEJS_DESIGN_PATTERNS_THIRD_EDITION.pdf
+2025-09-07 19:57:29,302 - INFO - Moved: 9781839214110-NODEJS_DESIGN_PATTERNS_THIRD_EDITION.pdf -> Design/General
+2025-09-07 19:57:29,302 - INFO - Processing: 9781800208988-MODERN_C_PROGRAMMING_COOKBOOK_SECOND_EDITION.pdf
+2025-09-07 19:57:29,309 - INFO - Moved: 9781800208988-MODERN_C_PROGRAMMING_COOKBOOK_SECOND_EDITION.pdf -> Programming/General
+2025-09-07 19:57:29,309 - INFO - Processing: [MS-SMB2].pdf
+2025-09-07 19:57:29,317 - INFO - Attempting online lookup for: [MS-SMB2].pdf
+2025-09-07 19:57:29,325 - INFO - Moved: [MS-SMB2].pdf -> Uncategorized
+2025-09-07 19:57:29,325 - INFO - Processing: 1-How-To-Build-An-Aviary.pdf
+2025-09-07 19:57:29,327 - INFO - Moved: 1-How-To-Build-An-Aviary.pdf -> Reference/Manuals
+2025-09-07 19:57:29,327 - INFO - Processing: 9781789801491-C_FUNDAMENTALS.pdf
+2025-09-07 19:57:29,329 - INFO - Attempting online lookup for: 9781789801491-C_FUNDAMENTALS.pdf
+2025-09-07 19:57:29,329 - INFO - Looking up book: 1 C FUNDAMENTALS
+2025-09-07 19:57:30,684 - INFO - Found book info via Google Books: The Fundamentals and Applications of Light-Emitting Diodes
+2025-09-07 19:57:30,685 - INFO - Looking up book: 1 C FUNDAMENTALS
+2025-09-07 19:57:31,355 - INFO - Found book info via Google Books: The Fundamentals and Applications of Light-Emitting Diodes
+2025-09-07 19:57:31,357 - INFO - Moved: 9781789801491-C_FUNDAMENTALS.pdf -> Uncategorized
+2025-09-07 19:57:31,357 - INFO - Processing: Webpack and React From apprentice to master (Vepsalainen J.) (Z-Library).pdf
+2025-09-07 19:57:31,363 - INFO - Moved: Webpack and React From apprentice to master (Vepsalainen J.) (Z-Library).pdf -> Programming/JavaScript
+2025-09-07 19:57:31,363 - INFO - Processing: How to Think About Algorithms (Jeff Edmonds) (Z-Library).pdf
+2025-09-07 19:57:31,371 - INFO - Moved: How to Think About Algorithms (Jeff Edmonds) (Z-Library).pdf -> Programming/Data Structures & Algorithms
+2025-09-07 19:57:31,371 - INFO - Processing: CplusplusConcurrencyInAction_PracticalMultithreading.pdf
+2025-09-07 19:57:31,375 - INFO - Attempting online lookup for: CplusplusConcurrencyInAction_PracticalMultithreading.pdf
+2025-09-07 19:57:31,375 - INFO - Looking up book: CplusplusConcurrencyInAction PracticalMultithreading
+2025-09-07 19:57:33,072 - INFO - Looking up book: CplusplusConcurrencyInAction PracticalMultithreading
+2025-09-07 19:57:34,989 - INFO - Moved: CplusplusConcurrencyInAction_PracticalMultithreading.pdf -> Uncategorized
+2025-09-07 19:57:34,990 - INFO - Processing: Avian Medicine and Surgery in Practice Companion and Aviary Birds (Bob Doneley) (Z-Library).pdf
+2025-09-07 19:57:35,029 - INFO - Moved: Avian Medicine and Surgery in Practice Companion and Aviary Birds (Bob Doneley) (Z-Library).pdf -> Non-Fiction/Science
+2025-09-07 19:57:35,030 - INFO - Processing: 9781801071109-EXPERT_PYTHON_PROGRAMMING_FOURTH_EDITION.pdf
+2025-09-07 19:57:35,041 - INFO - Moved: 9781801071109-EXPERT_PYTHON_PROGRAMMING_FOURTH_EDITION.pdf -> Programming/General
+2025-09-07 19:57:35,042 - INFO - Processing: Estimated Comparative Daily Dosages for Inhaled Corticosteroids.pdf
+2025-09-07 19:57:35,042 - INFO - Attempting online lookup for: Estimated Comparative Daily Dosages for Inhaled Corticosteroids.pdf
+2025-09-07 19:57:35,042 - INFO - Looking up book: Estimated Comparative Daily Dosages for Inhaled Corticosteroids
+2025-09-07 19:57:36,370 - INFO - Found book info via Google Books: Comparison of the Effects of Low Dose and High Dose Inhaled Corticosteroid Treatment of Mild to Moderate Asthma in Adults
+2025-09-07 19:57:36,370 - INFO - Looking up book: Estimated Comparative Daily Dosages for Inhaled Corticosteroids
+2025-09-07 19:57:37,304 - INFO - Found book info via Google Books: Comparison of the Effects of Low Dose and High Dose Inhaled Corticosteroid Treatment of Mild to Moderate Asthma in Adults
+2025-09-07 19:57:37,305 - INFO - Moved: Estimated Comparative Daily Dosages for Inhaled Corticosteroids.pdf -> Uncategorized
+2025-09-07 19:57:37,306 - INFO - Processing: Addison Wesley - Design Patterns Explained (2001).pdf
+2025-09-07 19:57:37,317 - INFO - Moved: Addison Wesley - Design Patterns Explained (2001).pdf -> Programming/Design Patterns
+2025-09-07 19:57:37,317 - INFO - Processing: Clinical Avian Medicine, Volumes 1  2 (Greg J. Harrison, Teresa L. Lightfoot) (Z-Library).pdf
+2025-09-07 19:57:37,432 - INFO - Moved: Clinical Avian Medicine, Volumes 1  2 (Greg J. Harrison, Teresa L. Lightfoot) (Z-Library).pdf -> Non-Fiction/Science
+2025-09-07 19:57:37,433 - INFO - Processing: C++ Concurrency in Action - Practical Multithreading.pdf
+2025-09-07 19:57:37,441 - INFO - Moved: C++ Concurrency in Action - Practical Multithreading.pdf -> Programming/C
+2025-09-07 19:57:37,441 - INFO - Processing: Essential+SQLAlchemy,+2nd+Edition_1.pdf
+2025-09-07 19:57:37,445 - INFO - Attempting online lookup for: Essential+SQLAlchemy,+2nd+Edition_1.pdf
+2025-09-07 19:57:37,445 - INFO - Looking up book: Essential+SQLAlchemy,+2nd+Edition 1
+2025-09-07 19:57:38,398 - INFO - Found book info via Google Books: Essential SQLAlchemy, 2nd Edition
+2025-09-07 19:57:38,398 - INFO - Looking up book: Essential+SQLAlchemy,+2nd+Edition 1
+2025-09-07 19:57:39,308 - INFO - Found book info via Google Books: Essential SQLAlchemy, 2nd Edition
+2025-09-07 19:57:39,312 - INFO - Moved: Essential+SQLAlchemy,+2nd+Edition_1.pdf -> Uncategorized
+2025-09-07 19:57:39,313 - INFO - Processing: F.Dunn, I.Parberry - 3D Math Primer for Graphics and Game Development.pdf
+2025-09-07 19:57:39,343 - INFO - Moved: F.Dunn, I.Parberry - 3D Math Primer for Graphics and Game Development.pdf -> Programming/Game Development
+2025-09-07 19:57:39,344 - INFO - Processing: bok_978-1-4842-7295-4.pdf
+2025-09-07 19:57:39,347 - INFO - Attempting online lookup for: bok_978-1-4842-7295-4.pdf
+2025-09-07 19:57:39,347 - INFO - Looking up book: bok 978 1 4
+2025-09-07 19:57:40,637 - INFO - Found book info via Google Books: Book catalog of the Library and Information Services Division
+2025-09-07 19:57:40,637 - INFO - Looking up book: bok 978 1 4
+2025-09-07 19:57:41,305 - INFO - Found book info via Google Books: Book catalog of the Library and Information Services Division
+2025-09-07 19:57:41,308 - INFO - Moved: bok_978-1-4842-7295-4.pdf -> Uncategorized
+2025-09-07 19:57:41,309 - INFO - Processing: avianmedicinepri0000unse.pdf
+2025-09-07 19:57:41,401 - INFO - Attempting online lookup for: avianmedicinepri0000unse.pdf
+2025-09-07 19:57:41,401 - INFO - Looking up book: avianmedicinepriunse
+2025-09-07 19:57:42,982 - INFO - Looking up book: avianmedicinepriunse
+2025-09-07 19:57:45,076 - INFO - Moved: avianmedicinepri0000unse.pdf -> Uncategorized
+2025-09-07 19:57:45,078 - INFO - Processing: Developing A Computer Operating System From Scratch (TINU TOM) (Z-Library).pdf
+2025-09-07 19:57:45,084 - INFO - Moved: Developing A Computer Operating System From Scratch (TINU TOM) (Z-Library).pdf -> Programming/General
+2025-09-07 19:57:45,085 - INFO - Processing: First Aid For Birds An Owners Guide to a Happy Healthy Pet (Julie Rach Mancini, Gary A. Gallerstein) (Z-Library).pdf
+2025-09-07 19:57:45,117 - INFO - Moved: First Aid For Birds An Owners Guide to a Happy Healthy Pet (Julie Rach Mancini, Gary A. Gallerstein) (Z-Library).pdf -> Reference/Manuals
+2025-09-07 19:57:45,118 - INFO - Processing: Veterinary Diagnostic Imaging Birds, Exotic Pets and Wildlife (Charles S. Farrow DVM) (Z-Library).pdf
+2025-09-07 19:57:45,180 - INFO - Moved: Veterinary Diagnostic Imaging Birds, Exotic Pets and Wildlife (Charles S. Farrow DVM) (Z-Library).pdf -> Non-Fiction/Nature
+2025-09-07 19:57:45,181 - INFO - Processing: c++ for lazy programmers.epub
+2025-09-07 19:57:45,201 - INFO - Moved: c++ for lazy programmers.epub -> Programming/C
+2025-09-07 19:57:45,201 - INFO - Processing: Aviary Const&Mgmt RCristo 2004.pdf
+2025-09-07 19:57:45,203 - INFO - Attempting online lookup for: Aviary Const&Mgmt RCristo 2004.pdf
+2025-09-07 19:57:45,203 - INFO - Looking up book: Aviary Const&Mgmt RCristo
+2025-09-07 19:57:46,988 - INFO - Looking up book: Aviary Const&Mgmt RCristo
+2025-09-07 19:57:49,003 - INFO - Moved: Aviary Const&Mgmt RCristo 2004.pdf -> Uncategorized
+2025-09-07 19:57:49,005 - INFO - Processing: WF-PDF-HOW-TO-BUILD-AN-OUTDOOR-AVIARY.pdf
+2025-09-07 19:57:49,007 - INFO - Moved: WF-PDF-HOW-TO-BUILD-AN-OUTDOOR-AVIARY.pdf -> Reference/Manuals
+2025-09-07 19:57:49,008 - INFO - Processing: Pathology of Pet and Aviary Birds (R. E. Schmidt, D. R. Reavill, D. N. Phalen) (Z-Library).pdf
+2025-09-07 19:57:49,061 - INFO - Moved: Pathology of Pet and Aviary Birds (R. E. Schmidt, D. R. Reavill, D. N. Phalen) (Z-Library).pdf -> Programming/R
+2025-09-07 19:57:49,062 - INFO - Processing: Discovering Modern C++ - Peter Gottschling.pdf
+2025-09-07 19:57:49,101 - INFO - Moved: Discovering Modern C++ - Peter Gottschling.pdf -> Programming/C
+2025-09-07 19:57:49,102 - INFO - Processing: BSAVA Manual of Psittacine Birds (Nigel Harcourt-Brown, John Chitty, (Editors)) (Z-Library).pdf
+2025-09-07 19:57:49,202 - INFO - Moved: BSAVA Manual of Psittacine Birds (Nigel Harcourt-Brown, John Chitty, (Editors)) (Z-Library).pdf -> Reference/Manuals
+2025-09-07 19:57:49,204 - INFO - Processing: Avian medicine and surgery in practice  companion and aviary birds (Bob Doneley) (Z-Library).pdf
+2025-09-07 19:57:49,308 - INFO - Moved: Avian medicine and surgery in practice  companion and aviary birds (Bob Doneley) (Z-Library).pdf -> Non-Fiction/Science
+2025-09-07 19:57:49,310 - INFO - Processing: Pathology of Pet and Aviary Birds (Robert E. Schmidt, Drury R. Reavill etc.) (Z-Library).pdf
+2025-09-07 19:57:49,345 - INFO - Moved: Pathology of Pet and Aviary Birds (Robert E. Schmidt, Drury R. Reavill etc.) (Z-Library).pdf -> Programming/R
+2025-09-07 19:57:49,346 - INFO - Processing: [MS-CIFS].pdf
+2025-09-07 19:57:49,361 - INFO - Attempting online lookup for: [MS-CIFS].pdf
+2025-09-07 19:57:49,375 - INFO - Moved: [MS-CIFS].pdf -> Uncategorized
+2025-09-07 19:57:49,376 - INFO - Processing: dokumen.pub_c20-for-programmers-3rd-edition-9780136905776-0136905691.epub
+2025-09-07 19:57:49,390 - INFO - Attempting online lookup for: dokumen.pub_c20-for-programmers-3rd-edition-9780136905776-0136905691.epub
+2025-09-07 19:57:49,390 - INFO - Looking up book: dokumen pub c20 for programmers 3rd edition 6 91
+2025-09-07 19:57:51,047 - INFO - Looking up book: dokumen pub c20 for programmers 3rd edition 6 91
+2025-09-07 19:57:53,018 - INFO - Moved: dokumen.pub_c20-for-programmers-3rd-edition-9780136905776-0136905691.epub -> Uncategorized
+2025-09-07 19:57:53,019 - INFO - Processing: Modern Operating Systems Global Edition (Bos Tanenbaum) (Z-Library).pdf
+2025-09-07 19:57:53,028 - INFO - Moved: Modern Operating Systems Global Edition (Bos Tanenbaum) (Z-Library).pdf -> Science/Computer Science
+2025-09-07 19:57:53,029 - INFO - Processing: Essential+SQLAlchemy,+2nd+Edition.pdf
+2025-09-07 19:57:53,032 - INFO - Duplicate found: /home/jason/TestBooks/Essential+SQLAlchemy,+2nd+Edition.pdf matches /home/jason/TestBooks/Uncategorized/Essential+SQLAlchemy,+2nd+Edition_1.pdf
+2025-09-07 19:58:00,000 - INFO - Attempting online lookup for: Essential+SQLAlchemy,+2nd+Edition.pdf
+2025-09-07 19:58:00,001 - INFO - Looking up book: Essential+SQLAlchemy,+2nd+Edition
+2025-09-07 19:58:00,266 - INFO - Found book info via Google Books: Essential SQLAlchemy, 2nd Edition
+2025-09-07 19:58:00,266 - INFO - Looking up book: Essential+SQLAlchemy,+2nd+Edition
+2025-09-07 19:58:01,253 - INFO - Found book info via Google Books: Essential SQLAlchemy, 2nd Edition
+2025-09-07 19:58:01,256 - WARNING - Hash collision: /home/jason/TestBooks/Uncategorized/Essential+SQLAlchemy,+2nd+Edition.pdf has same hash as /home/jason/TestBooks/Uncategorized/Essential+SQLAlchemy,+2nd+Edition_1.pdf
+2025-09-07 19:58:01,257 - INFO - Moved: Essential+SQLAlchemy,+2nd+Edition.pdf -> Uncategorized
+2025-09-07 19:58:01,258 - INFO - Processing: Advanced API Security.pdf
+2025-09-07 19:58:01,265 - INFO - Attempting online lookup for: Advanced API Security.pdf
+2025-09-07 19:58:01,265 - INFO - Looking up book: Advanced API Security
+2025-09-07 19:58:02,559 - INFO - Found book info via Google Books: Advanced API Security
+2025-09-07 19:58:02,559 - INFO - Online lookup suggested category: Reference/General
+2025-09-07 19:58:02,560 - INFO -   Online info: Advanced API Security by Prabath Siriwardena
+2025-09-07 19:58:02,568 - INFO - Moved: Advanced API Security.pdf -> Reference/General
+2025-09-07 19:58:02,569 - INFO - Processing: index.pdf
+2025-09-07 19:58:02,569 - INFO - Attempting online lookup for: index.pdf
+2025-09-07 19:58:02,569 - INFO - Looking up book: index
+2025-09-07 19:58:03,339 - INFO - Found book info via Google Books: What is an Index? A Few Notes on Indexes and Indexers
+2025-09-07 19:58:03,339 - INFO - Looking up book: index
+2025-09-07 19:58:04,594 - INFO - Found book info via Google Books: What is an Index? A Few Notes on Indexes and Indexers
+2025-09-07 19:58:04,595 - INFO - Moved: index.pdf -> Uncategorized
+2025-09-07 19:58:04,595 - INFO - Processing: Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library).pdf
+2025-09-07 19:58:04,801 - INFO - Moved: Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library).pdf -> Programming/C
+2025-09-07 19:58:04,803 - INFO - Processing: Audel Carpenters and Builders Math, Plans, and Specifications, All New 7th Edition (Audel Technical Trades Series, Volume 23) (Mark Richard Miller, Rex Miller) (Z-Library).pdf
+2025-09-07 19:58:04,810 - INFO - Moved: Audel Carpenters and Builders Math, Plans, and Specifications, All New 7th Edition (Audel Technical Trades Series, Volume 23) (Mark Richard Miller, Rex Miller) (Z-Library).pdf -> Mathematics/General
+2025-09-07 19:58:04,810 - INFO - Processing: Beginning Functional Javascript.pdf
+2025-09-07 19:58:04,816 - INFO - Moved: Beginning Functional Javascript.pdf -> Programming/JavaScript
+2025-09-07 19:58:04,816 - INFO - Processing: A Guide to Incubation  Handraising Parrots (Digney, Phil) (Z-Library).pdf
+2025-09-07 19:58:04,846 - INFO - Moved: A Guide to Incubation  Handraising Parrots (Digney, Phil) (Z-Library).pdf -> Reference/Manuals
+2025-09-07 19:58:04,847 - INFO - Processing: Black  Decker - The Complete Outdoor Builder - Updated Edition (Black  Decker) (Z-Library).pdf
+2025-09-07 19:58:04,904 - INFO - Moved: Black  Decker - The Complete Outdoor Builder - Updated Edition (Black  Decker) (Z-Library).pdf -> Design/General
+2025-09-07 19:58:04,906 - INFO - Processing: c-move-semantics-the-complete-guide-ebooknbsped-3967309002-9783967309003_compress.pdf
+2025-09-07 19:58:04,912 - INFO - Moved: c-move-semantics-the-complete-guide-ebooknbsped-3967309002-9783967309003_compress.pdf -> Programming/C
+2025-09-07 19:58:04,912 - INFO - Processing: Visual Mnemonics Pharmacology (Dr. Nazmul Alam) (Z-Library).pdf
+2025-09-07 19:58:04,927 - INFO - Moved: Visual Mnemonics Pharmacology (Dr. Nazmul Alam) (Z-Library).pdf -> Design/General
+2025-09-07 19:58:04,928 - INFO - Processing: Beginning Linux Programming, 4 Ed.pdf
+2025-09-07 19:58:04,938 - INFO - Moved: Beginning Linux Programming, 4 Ed.pdf -> Programming/Shell/Bash
+2025-09-07 19:58:04,939 - INFO - Processing: Advanced API Security.epub
+2025-09-07 19:58:04,945 - INFO - Attempting online lookup for: Advanced API Security.epub
+2025-09-07 19:58:04,945 - INFO - Looking up book: Advanced API Security
+2025-09-07 19:58:05,349 - INFO - Found book info via Google Books: Advanced API Security
+2025-09-07 19:58:05,349 - INFO - Online lookup suggested category: Reference/General
+2025-09-07 19:58:05,349 - INFO -   Online info: Advanced API Security by Prabath Siriwardena
+2025-09-07 19:58:05,356 - INFO - Moved: Advanced API Security.epub -> Reference/General
+2025-09-07 19:58:05,356 - INFO - Processing: vdoc.pub_webpack-5-up-and-running-a-quick-and-practical-introduction-to-the-javascript-application-bundler.pdf
+2025-09-07 19:58:05,362 - INFO - Moved: vdoc.pub_webpack-5-up-and-running-a-quick-and-practical-introduction-to-the-javascript-application-bundler.pdf -> Programming/JavaScript
+2025-09-07 19:58:05,363 - INFO - Processing: Effective_Modern_C__.pdf
+2025-09-07 19:58:05,366 - INFO - Attempting online lookup for: Effective_Modern_C__.pdf
+2025-09-07 19:58:05,366 - INFO - Looking up book: Effective Modern C
+2025-09-07 19:58:06,336 - INFO - Found book info via Google Books: Effective Modern C++
+2025-09-07 19:58:06,336 - INFO - Online lookup suggested category: Reference/General
+2025-09-07 19:58:06,336 - INFO -   Online info: Effective Modern C++ by Scott Meyers
+2025-09-07 19:58:06,340 - INFO - Moved: Effective_Modern_C__.pdf -> Reference/General
+2025-09-07 19:58:06,341 - INFO - Processing: Operating Systems Principles and Practice, Vol. 1 Kernels and Processes (Thomas Anderson, Michael Dahlin) (Z-Library).epub
+2025-09-07 19:58:06,343 - INFO - Moved: Operating Systems Principles and Practice, Vol. 1 Kernels and Processes (Thomas Anderson, Michael Dahlin) (Z-Library).epub -> Science/Computer Science
+2025-09-07 19:58:06,343 - INFO - Processing: JUMBINCBT12-Manual-8-13-2020-FNL.pdf
+2025-09-07 19:58:06,347 - INFO - Moved: JUMBINCBT12-Manual-8-13-2020-FNL.pdf -> Reference/Manuals
+2025-09-07 19:58:06,348 - INFO - Organization complete!
+2025-09-07 20:28:03,038 - INFO - Starting file reset operation...
+2025-09-07 20:28:03,038 - INFO - Reset failed: 'LocalFileHandler' object has no attribute 'walk'
+2025-09-07 20:28:20,111 - INFO - Starting file reset operation...
+2025-09-07 20:28:20,112 - INFO - Reset failed: 'LocalFileHandler' object has no attribute 'walk'
+2025-09-07 20:34:20,193 - INFO - Starting file reset operation...
+2025-09-07 20:34:20,194 - INFO - Found 67 files to reset
+2025-09-07 20:34:20,203 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Go
+2025-09-07 20:34:20,203 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/C++
+2025-09-07 20:34:20,203 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Design Patterns
+2025-09-07 20:34:20,204 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/General
+2025-09-07 20:34:20,204 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/R
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/C
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Game Development
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Data Structures & Algorithms
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Shell/Bash
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Shell
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/JavaScript
+2025-09-07 20:34:20,205 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Python
+2025-09-07 20:34:20,206 - INFO - Removed empty directory: /home/jason/TestBooks/Programming
+2025-09-07 20:34:20,206 - INFO - Removed empty directory: /home/jason/TestBooks/Science/Computer Science
+2025-09-07 20:34:20,206 - INFO - Removed empty directory: /home/jason/TestBooks/Science
+2025-09-07 20:34:20,206 - INFO - Removed empty directory: /home/jason/TestBooks/Mathematics/General
+2025-09-07 20:34:20,206 - INFO - Removed empty directory: /home/jason/TestBooks/Mathematics
+2025-09-07 20:34:20,206 - INFO - Removed empty directory: /home/jason/TestBooks/Design/General
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Design/Graphic Design
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Design
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Uncategorized
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/Textbooks
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/Manuals
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/General
+2025-09-07 20:34:20,207 - INFO - Removed empty directory: /home/jason/TestBooks/Reference
+2025-09-07 20:34:20,208 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction/Science
+2025-09-07 20:34:20,208 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction/History
+2025-09-07 20:34:20,208 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction/Nature
+2025-09-07 20:34:20,209 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction
+2025-09-07 20:34:20,209 - INFO - Reset completed: 67 files moved, 0 errors
+2025-09-07 20:34:33,079 - INFO - Starting organization from /home/jason/TestBooks to /home/jason/TestBooks
+2025-09-07 20:34:33,081 - INFO - Found 67 ebook files to process
+2025-09-07 20:34:33,082 - INFO - Processing: 1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf
+2025-09-07 20:34:33,090 - INFO - Duplicate found: /home/jason/TestBooks/1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf matches /home/jason/TestBooks/Programming/Go/1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf
+2025-09-07 20:34:38,424 - WARNING - Hash collision: /home/jason/TestBooks/Programming/R/1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf has same hash as /home/jason/TestBooks/Programming/Go/1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf
+2025-09-07 20:34:38,425 - INFO - Moved: 1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}.pdf -> Programming/R
+2025-09-07 20:34:38,426 - INFO - Processing: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf
+2025-09-07 20:34:38,440 - INFO - Duplicate found: /home/jason/TestBooks/Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf matches /home/jason/TestBooks/Uncategorized/Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf
+2025-09-07 20:34:40,344 - INFO - Attempting online lookup for: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf
+2025-09-07 20:34:40,344 - INFO - Looking up book: Exotic Pet Behavior Birds, Reptiles, and Small Mammals
+2025-09-07 20:34:40,708 - INFO - Found book info via Google Books: Exotic Pet Behavior
+2025-09-07 20:34:40,708 - INFO - Looking up book: Exotic Pet Behavior Birds, Reptiles, and Small Mammals
+2025-09-07 20:34:41,629 - INFO - Found book info via Google Books: Exotic Pet Behavior
+2025-09-07 20:34:41,644 - INFO - Moved: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library).pdf -> Uncategorized
+2025-09-07 20:34:41,645 - INFO - Processing: Beginning_c++_20.pdf
+2025-09-07 20:34:41,652 - INFO - Duplicate found: /home/jason/TestBooks/Beginning_c++_20.pdf matches /home/jason/TestBooks/Programming/General/Beginning_c++_20.pdf
+2025-09-07 20:34:46,178 - WARNING - Hash collision: /home/jason/TestBooks/Programming/C++/Beginning_c++_20.pdf has same hash as /home/jason/TestBooks/Programming/General/Beginning_c++_20.pdf
+2025-09-07 20:34:46,179 - INFO - Moved: Beginning_c++_20.pdf -> Programming/C++
+2025-09-07 20:34:46,180 - INFO - Processing: codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs.pdf
+2025-09-07 20:34:46,180 - INFO - Duplicate found: /home/jason/TestBooks/codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs.pdf matches /home/jason/TestBooks/Programming/JavaScript/codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs.pdf
+2025-09-07 20:34:47,854 - INFO - Moved: codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs.pdf -> Programming/JavaScript
+2025-09-07 20:34:47,854 - INFO - Processing: Seagate - Checkout.pdf
+2025-09-07 20:34:47,855 - INFO - Duplicate found: /home/jason/TestBooks/Seagate - Checkout.pdf matches /home/jason/TestBooks/Uncategorized/Seagate - Checkout.pdf
+2025-09-07 20:34:49,095 - INFO - Attempting online lookup for: Seagate - Checkout.pdf
+2025-09-07 20:34:49,095 - INFO - Looking up book: Seagate Checkout
+2025-09-07 20:34:49,494 - INFO - Found book info via Google Books: Seagate Info
+2025-09-07 20:34:49,495 - INFO - Looking up book: Seagate Checkout
+2025-09-07 20:34:50,413 - INFO - Found book info via Google Books: Seagate Info
+2025-09-07 20:34:50,415 - INFO - Moved: Seagate - Checkout.pdf -> Uncategorized
+2025-09-07 20:34:50,415 - INFO - Processing: [MS-SMB2]-230920.pdf
+2025-09-07 20:34:50,423 - INFO - Duplicate found: /home/jason/TestBooks/[MS-SMB2]-230920.pdf matches /home/jason/TestBooks/Uncategorized/[MS-SMB2]-230920.pdf
+2025-09-07 20:34:52,074 - INFO - Attempting online lookup for: [MS-SMB2]-230920.pdf
+2025-09-07 20:34:52,074 - INFO - Looking up book: 20
+2025-09-07 20:34:52,425 - INFO - Found book info via Google Books: Ballerina Numbers Practice
+2025-09-07 20:34:52,425 - INFO - Looking up book: 20
+2025-09-07 20:34:53,390 - INFO - Found book info via Google Books: Ballerina Numbers Practice
+2025-09-07 20:34:53,401 - INFO - Moved: [MS-SMB2]-230920.pdf -> Uncategorized
+2025-09-07 20:34:53,401 - INFO - Processing: Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library).pdf
+2025-09-07 20:34:53,406 - INFO - Duplicate found: /home/jason/TestBooks/Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library).pdf matches /home/jason/TestBooks/Design/Graphic Design/Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library).pdf
+2025-09-07 20:34:55,063 - INFO - Moved: Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library).pdf -> Design/Graphic Design
+2025-09-07 20:34:55,064 - INFO - Processing: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf
+2025-09-07 20:34:55,071 - INFO - Duplicate found: /home/jason/TestBooks/Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf matches /home/jason/TestBooks/Non-Fiction/History/Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf
+2025-09-07 20:34:56,673 - WARNING - Hash collision: /home/jason/TestBooks/Science/Veterinary Science/Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf has same hash as /home/jason/TestBooks/Non-Fiction/History/Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf
+2025-09-07 20:34:56,674 - INFO - Moved: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library).pdf -> Science/Veterinary Science
+2025-09-07 20:34:56,675 - INFO - Processing: C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf
+2025-09-07 20:34:56,676 - INFO - Duplicate found: /home/jason/TestBooks/C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf matches /home/jason/TestBooks/Programming/Python/C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf
+2025-09-07 20:34:58,505 - WARNING - Hash collision: /home/jason/TestBooks/Non-Fiction/Science/C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf has same hash as /home/jason/TestBooks/Programming/Python/C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf
+2025-09-07 20:34:58,507 - INFO - Moved: C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science.pdf -> Non-Fiction/Science
+2025-09-07 20:34:58,508 - INFO - Processing: c++20 for Lazy Programmers.pdf
+2025-09-07 20:34:58,518 - INFO - Duplicate found: /home/jason/TestBooks/c++20 for Lazy Programmers.pdf matches /home/jason/TestBooks/Programming/C++/c++20 for Lazy Programmers.pdf
+2025-09-07 20:34:59,861 - INFO - Moved: c++20 for Lazy Programmers.pdf -> Programming/C++
+2025-09-07 20:34:59,861 - INFO - Processing: Beginning Functional Javascript.epub
+2025-09-07 20:34:59,863 - INFO - Duplicate found: /home/jason/TestBooks/Beginning Functional Javascript.epub matches /home/jason/TestBooks/Programming/JavaScript/Beginning Functional Javascript.epub
+2025-09-07 20:35:01,154 - INFO - Moved: Beginning Functional Javascript.epub -> Programming/JavaScript
+2025-09-07 20:35:01,154 - INFO - Processing: Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library).pdf
+2025-09-07 20:35:01,203 - INFO - Duplicate found: /home/jason/TestBooks/Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library).pdf matches /home/jason/TestBooks/Reference/Manuals/Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library).pdf
+2025-09-07 20:35:02,538 - INFO - Moved: Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library).pdf -> Reference/Manuals
+2025-09-07 20:35:02,540 - INFO - Processing: Concurrency in Go.pdf
+2025-09-07 20:35:02,543 - INFO - Duplicate found: /home/jason/TestBooks/Concurrency in Go.pdf matches /home/jason/TestBooks/Uncategorized/Concurrency in Go.pdf
+2025-09-07 20:35:04,254 - WARNING - Hash collision: /home/jason/TestBooks/Programming/Go/Concurrency in Go.pdf has same hash as /home/jason/TestBooks/Uncategorized/Concurrency in Go.pdf
+2025-09-07 20:35:04,255 - INFO - Moved: Concurrency in Go.pdf -> Programming/Go
+2025-09-07 20:35:04,255 - INFO - Processing: c++ - Template detects if T is pointer or class - Stack Overflow.pdf
+2025-09-07 20:35:04,256 - INFO - Duplicate found: /home/jason/TestBooks/c++ - Template detects if T is pointer or class - Stack Overflow.pdf matches /home/jason/TestBooks/Programming/C/c++ - Template detects if T is pointer or class - Stack Overflow.pdf
+2025-09-07 20:35:08,067 - INFO - Attempting online lookup for: c++ - Template detects if T is pointer or class - Stack Overflow.pdf
+2025-09-07 20:35:08,067 - INFO - Looking up book: c++ Template detects if T is pointer or class Stack Overflow
+2025-09-07 20:35:09,356 - INFO - Looking up book: c++ Template detects if T is pointer or class Stack Overflow
+2025-09-07 20:35:11,116 - WARNING - Hash collision: /home/jason/TestBooks/Uncategorized/c++ - Template detects if T is pointer or class - Stack Overflow.pdf has same hash as /home/jason/TestBooks/Programming/C/c++ - Template detects if T is pointer or class - Stack Overflow.pdf
+2025-09-07 20:35:11,116 - INFO - Moved: c++ - Template detects if T is pointer or class - Stack Overflow.pdf -> Uncategorized
+2025-09-07 20:35:11,117 - INFO - Processing: BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library).pdf
+2025-09-07 20:35:11,409 - INFO - Duplicate found: /home/jason/TestBooks/BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library).pdf matches /home/jason/TestBooks/Reference/Manuals/BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library).pdf
+2025-09-07 20:35:13,844 - INFO - Organization complete!
+2025-09-07 20:35:33,640 - INFO - Starting file reset operation...
+2025-09-07 20:35:33,641 - INFO - Found 67 files to reset
+2025-09-07 20:35:33,650 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Go
+2025-09-07 20:35:33,650 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/C++
+2025-09-07 20:35:33,650 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/R
+2025-09-07 20:35:33,651 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/JavaScript
+2025-09-07 20:35:33,651 - INFO - Removed empty directory: /home/jason/TestBooks/Programming
+2025-09-07 20:35:33,651 - INFO - Removed empty directory: /home/jason/TestBooks/Science/Veterinary Science
+2025-09-07 20:35:33,651 - INFO - Removed empty directory: /home/jason/TestBooks/Science
+2025-09-07 20:35:33,651 - INFO - Removed empty directory: /home/jason/TestBooks/Design/Graphic Design
+2025-09-07 20:35:33,651 - INFO - Removed empty directory: /home/jason/TestBooks/Design
+2025-09-07 20:35:33,652 - INFO - Removed empty directory: /home/jason/TestBooks/Uncategorized
+2025-09-07 20:35:33,652 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/Manuals
+2025-09-07 20:35:33,652 - INFO - Removed empty directory: /home/jason/TestBooks/Reference
+2025-09-07 20:35:33,652 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction/Science
+2025-09-07 20:35:33,652 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction
+2025-09-07 20:35:33,652 - INFO - Reset completed: 67 files moved, 0 errors
+2025-09-07 20:36:00,624 - INFO - Starting organization from /home/jason/TestBooks to /home/jason/TestBooks
+2025-09-07 20:36:00,625 - INFO - Found 67 ebook files to process
+2025-09-07 20:36:00,625 - INFO - Processing: Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library)_1.pdf
+2025-09-07 20:36:00,727 - INFO - Duplicate found: /home/jason/TestBooks/Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library)_1.pdf matches /home/jason/TestBooks/Programming/C/Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library).pdf
+2025-09-07 20:36:05,426 - INFO - Organization complete!
+2025-09-07 20:36:24,177 - INFO - Starting file reset operation...
+2025-09-07 20:36:24,178 - INFO - Found 67 files to reset
+2025-09-07 20:36:24,188 - INFO - Reset completed: 67 files moved, 0 errors
+2025-09-07 20:36:27,149 - INFO - Starting organization from /home/jason/TestBooks to /home/jason/TestBooks
+2025-09-07 20:36:27,151 - INFO - Found 67 ebook files to process
+2025-09-07 20:36:27,151 - INFO - Processing: Beginning_c++_20_1.pdf
+2025-09-07 20:36:27,171 - INFO - Moved: Beginning_c++_20_1.pdf -> Programming/C++
+2025-09-07 20:36:27,172 - INFO - Processing: A Guide to Incubation  Handraising Parrots (Digney, Phil) (Z-Library)_1_1.pdf
+2025-09-07 20:36:27,202 - INFO - Moved: A Guide to Incubation  Handraising Parrots (Digney, Phil) (Z-Library)_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:27,203 - INFO - Processing: Beginning Functional Javascript_1_1.pdf
+2025-09-07 20:36:27,206 - INFO - Attempting online lookup for: Beginning Functional Javascript_1_1.pdf
+2025-09-07 20:36:27,206 - INFO - Looking up book: Beginning Functional Javascript 1 1
+2025-09-07 20:36:27,754 - INFO - Found book info via Google Books: Beginning Functional JavaScript
+2025-09-07 20:36:27,754 - INFO - Online lookup suggested category: Programming/JavaScript
+2025-09-07 20:36:27,755 - INFO -   Online info: Beginning Functional JavaScript by Anto Aravinth, Srikanth Machiraju
+2025-09-07 20:36:27,759 - INFO - Moved: Beginning Functional Javascript_1_1.pdf -> Programming/JavaScript
+2025-09-07 20:36:27,760 - INFO - Processing: Operating Systems Principles and Practice, Vol. 1 Kernels and Processes (Thomas Anderson, Michael Dahlin) (Z-Library)_1_1.epub
+2025-09-07 20:36:27,764 - INFO - Moved: Operating Systems Principles and Practice, Vol. 1 Kernels and Processes (Thomas Anderson, Michael Dahlin) (Z-Library)_1_1.epub -> Science/Computer Science
+2025-09-07 20:36:27,765 - INFO - Processing: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library)_1.pdf
+2025-09-07 20:36:27,777 - INFO - Moved: Pet bird diseases and care (Indranil Samanta, Samiran Bandyopadhyay) (Z-Library)_1.pdf -> Science/Veterinary Science
+2025-09-07 20:36:27,778 - INFO - Processing: Developing A Computer Operating System From Scratch (TINU TOM) (Z-Library)_1_1.pdf
+2025-09-07 20:36:27,785 - INFO - Moved: Developing A Computer Operating System From Scratch (TINU TOM) (Z-Library)_1_1.pdf -> Programming/General
+2025-09-07 20:36:27,785 - INFO - Processing: 9781789801491-C_FUNDAMENTALS_1_1.pdf
+2025-09-07 20:36:27,787 - INFO - Attempting online lookup for: 9781789801491-C_FUNDAMENTALS_1_1.pdf
+2025-09-07 20:36:27,787 - INFO - Looking up book: 1 C FUNDAMENTALS 1 1
+2025-09-07 20:36:28,717 - INFO - Found book info via Google Books: Music Fundamentals
+2025-09-07 20:36:28,717 - INFO - Online lookup suggested category: Reference/Textbooks
+2025-09-07 20:36:28,717 - INFO -   Online info: Music Fundamentals by Sumy Takesue
+2025-09-07 20:36:28,720 - INFO - Moved: 9781789801491-C_FUNDAMENTALS_1_1.pdf -> Reference/Textbooks
+2025-09-07 20:36:28,722 - INFO - Processing: Essential+SQLAlchemy,+2nd+Edition_1_1.pdf
+2025-09-07 20:36:28,729 - INFO - Moved: Essential+SQLAlchemy,+2nd+Edition_1_1.pdf -> Programming/Python
+2025-09-07 20:36:28,729 - INFO - Processing: Essential+SQLAlchemy,+2nd+Edition_1_1_1.pdf
+2025-09-07 20:36:28,732 - INFO - Duplicate found: /home/jason/TestBooks/Essential+SQLAlchemy,+2nd+Edition_1_1_1.pdf matches /home/jason/TestBooks/Programming/Python/Essential+SQLAlchemy,+2nd+Edition_1_1.pdf
+2025-09-07 20:36:32,382 - WARNING - Hash collision: /home/jason/TestBooks/Programming/Python/Essential+SQLAlchemy,+2nd+Edition_1_1_1.pdf has same hash as /home/jason/TestBooks/Programming/Python/Essential+SQLAlchemy,+2nd+Edition_1_1.pdf
+2025-09-07 20:36:32,382 - INFO - Moved: Essential+SQLAlchemy,+2nd+Edition_1_1_1.pdf -> Programming/Python
+2025-09-07 20:36:32,383 - INFO - Processing: Pathology of Pet and Aviary Birds (Robert E. Schmidt, Drury R. Reavill etc.) (Z-Library)_1_1.pdf
+2025-09-07 20:36:32,418 - INFO - Moved: Pathology of Pet and Aviary Birds (Robert E. Schmidt, Drury R. Reavill etc.) (Z-Library)_1_1.pdf -> Science/Medicine
+2025-09-07 20:36:32,418 - INFO - Processing: c-move-semantics-the-complete-guide-ebooknbsped-3967309002-9783967309003_compress_1_1.pdf
+2025-09-07 20:36:32,425 - INFO - Moved: c-move-semantics-the-complete-guide-ebooknbsped-3967309002-9783967309003_compress_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:32,425 - INFO - Processing: c++20 for Lazy Programmers_1.pdf
+2025-09-07 20:36:32,443 - INFO - Moved: c++20 for Lazy Programmers_1.pdf -> Programming/C++
+2025-09-07 20:36:32,444 - INFO - Processing: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library)_1.pdf
+2025-09-07 20:36:32,459 - INFO - Attempting online lookup for: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library)_1.pdf
+2025-09-07 20:36:32,459 - INFO - Looking up book: Exotic Pet Behavior Birds, Reptiles, and Small Mammals 1
+2025-09-07 20:36:32,888 - INFO - Found book info via Google Books: Exotic Pet Behavior
+2025-09-07 20:36:32,889 - INFO - Looking up book: Exotic Pet Behavior Birds, Reptiles, and Small Mammals 1
+2025-09-07 20:36:33,832 - INFO - Found book info via Google Books: Exotic Pet Behavior
+2025-09-07 20:36:33,847 - INFO - Moved: Exotic Pet Behavior Birds, Reptiles, and Small Mammals (Teresa Bradley Bays DVM etc.) (Z-Library)_1.pdf -> Uncategorized
+2025-09-07 20:36:33,848 - INFO - Processing: Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library)_1_1.pdf
+2025-09-07 20:36:33,952 - INFO - Attempting online lookup for: Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library)_1_1.pdf
+2025-09-07 20:36:33,952 - INFO - Looking up book: Goodman and Gilmans The Pharmacological Basis of Therapeutics 1 1
+2025-09-07 20:36:34,915 - INFO - Found book info via Google Books: Goodman and Gilman's The pharmacological basis of therapeutics : in two volumes. 2
+2025-09-07 20:36:34,915 - INFO - Looking up book: Goodman and Gilmans The Pharmacological Basis of Therapeutics 1 1
+2025-09-07 20:36:35,926 - INFO - Found book info via Google Books: Goodman and Gilman's The pharmacological basis of therapeutics : in two volumes. 2
+2025-09-07 20:36:36,028 - INFO - Moved: Goodman and Gilmans The Pharmacological Basis of Therapeutics (Laurence L. Brunton, Bjorn C. Knollmann) (Z-Library)_1_1.pdf -> Uncategorized
+2025-09-07 20:36:36,029 - INFO - Processing: Advanced API Security_1_1.epub
+2025-09-07 20:36:36,041 - INFO - Moved: Advanced API Security_1_1.epub -> Programming/API
+2025-09-07 20:36:36,041 - INFO - Processing: 9781801071109-EXPERT_PYTHON_PROGRAMMING_FOURTH_EDITION_1_1.pdf
+2025-09-07 20:36:36,052 - INFO - Moved: 9781801071109-EXPERT_PYTHON_PROGRAMMING_FOURTH_EDITION_1_1.pdf -> Programming/General
+2025-09-07 20:36:36,053 - INFO - Processing: C++ Concurrency in Action - Practical Multithreading_1_1.pdf
+2025-09-07 20:36:36,063 - INFO - Moved: C++ Concurrency in Action - Practical Multithreading_1_1.pdf -> Programming/C++
+2025-09-07 20:36:36,064 - INFO - Processing: vdoc.pub_webpack-5-up-and-running-a-quick-and-practical-introduction-to-the-javascript-application-bundler_1_1.pdf
+2025-09-07 20:36:36,073 - INFO - Moved: vdoc.pub_webpack-5-up-and-running-a-quick-and-practical-introduction-to-the-javascript-application-bundler_1_1.pdf -> Programming/JavaScript
+2025-09-07 20:36:36,074 - INFO - Processing: JUMBINCBT12-Manual-8-13-2020-FNL_1_1.pdf
+2025-09-07 20:36:36,079 - INFO - Moved: JUMBINCBT12-Manual-8-13-2020-FNL_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:36,080 - INFO - Processing: Webpack and React From apprentice to master (Vepsalainen J.) (Z-Library)_1_1.pdf
+2025-09-07 20:36:36,088 - INFO - Moved: Webpack and React From apprentice to master (Vepsalainen J.) (Z-Library)_1_1.pdf -> Programming/JavaScript
+2025-09-07 20:36:36,089 - INFO - Processing: C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science_1.pdf
+2025-09-07 20:36:36,092 - INFO - Moved: C++ Type Erasure_ Wrapping Any Type _ by Debby Nirwan _ Towards Data Science_1.pdf -> Science/General
+2025-09-07 20:36:36,093 - INFO - Processing: 9781800208988-MODERN_C_PROGRAMMING_COOKBOOK_SECOND_EDITION_1_1.pdf
+2025-09-07 20:36:36,102 - INFO - Moved: 9781800208988-MODERN_C_PROGRAMMING_COOKBOOK_SECOND_EDITION_1_1.pdf -> Programming/General
+2025-09-07 20:36:36,103 - INFO - Processing: Concurrency in Go_1.pdf
+2025-09-07 20:36:36,112 - INFO - Moved: Concurrency in Go_1.pdf -> Programming/Go
+2025-09-07 20:36:36,112 - INFO - Processing: Avian Medicine and Surgery in Practice Companion and Aviary Birds (Bob Doneley) (Z-Library)_1_1.pdf
+2025-09-07 20:36:36,150 - INFO - Moved: Avian Medicine and Surgery in Practice Companion and Aviary Birds (Bob Doneley) (Z-Library)_1_1.pdf -> Science/Veterinary Science
+2025-09-07 20:36:36,151 - INFO - Processing: Hand-Rearing Birds (Laurie Gage, Rebecca Duerr) (Z-Library)_1_1.pdf
+2025-09-07 20:36:36,157 - INFO - Attempting online lookup for: Hand-Rearing Birds (Laurie Gage, Rebecca Duerr) (Z-Library)_1_1.pdf
+2025-09-07 20:36:36,158 - INFO - Looking up book: Hand Rearing Birds 1 1
+2025-09-07 20:36:36,834 - INFO - Found book info via Google Books: Hand-Rearing Birds
+2025-09-07 20:36:36,834 - INFO - Online lookup suggested category: Reference/General
+2025-09-07 20:36:36,835 - INFO -   Online info: Hand-Rearing Birds by Laurie J. Gage, Rebecca S. Duerr
+2025-09-07 20:36:36,841 - INFO - Moved: Hand-Rearing Birds (Laurie Gage, Rebecca Duerr) (Z-Library)_1_1.pdf -> Reference/General
+2025-09-07 20:36:36,841 - INFO - Processing: BSAVA Manual of Psittacine Birds (Nigel Harcourt-Brown, John Chitty, (Editors)) (Z-Library)_1_1.pdf
+2025-09-07 20:36:36,940 - INFO - Moved: BSAVA Manual of Psittacine Birds (Nigel Harcourt-Brown, John Chitty, (Editors)) (Z-Library)_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:36,941 - INFO - Processing: Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library)_1.pdf
+2025-09-07 20:36:37,040 - INFO - Moved: Black  Decker The Complete Guide to Sheds, 3rd Edition Design  Build a Shed - Complete Plans - Step-by-Step How-To (Editors of CPi, Editors of Cool Springs Press) (Z-Library)_1.pdf -> Reference/Manuals
+2025-09-07 20:36:37,041 - INFO - Processing: Pathology of Pet and Aviary Birds (R. E. Schmidt, D. R. Reavill, D. N. Phalen) (Z-Library)_1_1.pdf
+2025-09-07 20:36:37,090 - INFO - Moved: Pathology of Pet and Aviary Birds (R. E. Schmidt, D. R. Reavill, D. N. Phalen) (Z-Library)_1_1.pdf -> Science/Medicine
+2025-09-07 20:36:37,090 - INFO - Processing: [MS-CIFS]_1_1.pdf
+2025-09-07 20:36:37,105 - INFO - Attempting online lookup for: [MS-CIFS]_1_1.pdf
+2025-09-07 20:36:37,105 - INFO - Looking up book: 1 1
+2025-09-07 20:36:37,808 - INFO - Found book info via Google Books: 1 + 1 = 1
+2025-09-07 20:36:37,808 - INFO - Online lookup suggested category: Non-Fiction/Religion & Spirituality
+2025-09-07 20:36:37,809 - INFO -   Online info: 1 + 1 = 1 by E. Dale Dickson
+2025-09-07 20:36:37,824 - INFO - Moved: [MS-CIFS]_1_1.pdf -> Non-Fiction/Religion & Spirituality
+2025-09-07 20:36:37,825 - INFO - Processing: Black  Decker - The Complete Outdoor Builder - Updated Edition (Black  Decker) (Z-Library)_1_1.pdf
+2025-09-07 20:36:37,883 - INFO - Moved: Black  Decker - The Complete Outdoor Builder - Updated Edition (Black  Decker) (Z-Library)_1_1.pdf -> Design/General
+2025-09-07 20:36:37,884 - INFO - Processing: Beginning Linux Programming, 4 Ed_1_1.pdf
+2025-09-07 20:36:37,895 - INFO - Moved: Beginning Linux Programming, 4 Ed_1_1.pdf -> Programming/Shell/Bash
+2025-09-07 20:36:37,895 - INFO - Processing: [MS-SMB2]-230920_1.pdf
+2025-09-07 20:36:37,903 - INFO - Attempting online lookup for: [MS-SMB2]-230920_1.pdf
+2025-09-07 20:36:37,903 - INFO - Looking up book: 20 1
+2025-09-07 20:36:38,979 - INFO - Found book info via Google Books: I-20-1 Construction, Alabama State Line to SR-61 in Villa Rica, Haralson County
+2025-09-07 20:36:38,980 - INFO - Looking up book: 20 1
+2025-09-07 20:36:39,776 - INFO - Found book info via Google Books: I-20-1 Construction, Alabama State Line to SR-61 in Villa Rica, Haralson County
+2025-09-07 20:36:39,784 - INFO - Moved: [MS-SMB2]-230920_1.pdf -> Uncategorized
+2025-09-07 20:36:39,786 - INFO - Processing: index_1_1.pdf
+2025-09-07 20:36:39,787 - INFO - Attempting online lookup for: index_1_1.pdf
+2025-09-07 20:36:39,787 - INFO - Looking up book: index 1 1
+2025-09-07 20:36:40,754 - INFO - Found book info via Google Books: Album of American History: index ; 1 (1-4) ; 1 (5)
+2025-09-07 20:36:40,754 - INFO - Online lookup suggested category: Non-Fiction/History
+2025-09-07 20:36:40,755 - INFO -   Online info: Album of American History: index ; 1 (1-4) ; 1 (5) by James Truslow Adams, Joseph G. E. Hopkins
+2025-09-07 20:36:40,756 - INFO - Moved: index_1_1.pdf -> Non-Fiction/History
+2025-09-07 20:36:40,757 - INFO - Processing: F.Dunn, I.Parberry - 3D Math Primer for Graphics and Game Development_1_1.pdf
+2025-09-07 20:36:40,787 - INFO - Moved: F.Dunn, I.Parberry - 3D Math Primer for Graphics and Game Development_1_1.pdf -> Programming/Game Development
+2025-09-07 20:36:40,788 - INFO - Processing: Avian medicine and surgery in practice  companion and aviary birds (Bob Doneley) (Z-Library)_1_1.pdf
+2025-09-07 20:36:40,893 - INFO - Moved: Avian medicine and surgery in practice  companion and aviary birds (Bob Doneley) (Z-Library)_1_1.pdf -> Science/Veterinary Science
+2025-09-07 20:36:40,894 - INFO - Processing: Seagate - Checkout_1.pdf
+2025-09-07 20:36:40,895 - INFO - Attempting online lookup for: Seagate - Checkout_1.pdf
+2025-09-07 20:36:40,895 - INFO - Looking up book: Seagate Checkout 1
+2025-09-07 20:36:42,133 - INFO - Found book info via Google Books: Seagate Info
+2025-09-07 20:36:42,134 - INFO - Looking up book: Seagate Checkout 1
+2025-09-07 20:36:42,903 - INFO - Found book info via Google Books: Seagate Info
+2025-09-07 20:36:42,904 - INFO - Moved: Seagate - Checkout_1.pdf -> Uncategorized
+2025-09-07 20:36:42,905 - INFO - Processing: 9781839214110-NODEJS_DESIGN_PATTERNS_THIRD_EDITION_1_1.pdf
+2025-09-07 20:36:42,917 - INFO - Moved: 9781839214110-NODEJS_DESIGN_PATTERNS_THIRD_EDITION_1_1.pdf -> Design/General
+2025-09-07 20:36:42,918 - INFO - Processing: Beginning Functional Javascript_1.epub
+2025-09-07 20:36:42,920 - INFO - Attempting online lookup for: Beginning Functional Javascript_1.epub
+2025-09-07 20:36:42,920 - INFO - Looking up book: Beginning Functional Javascript 1
+2025-09-07 20:36:44,042 - INFO - Found book info via Google Books: Beginning Functional JavaScript
+2025-09-07 20:36:44,043 - INFO - Online lookup suggested category: Programming/JavaScript
+2025-09-07 20:36:44,043 - INFO -   Online info: Beginning Functional JavaScript by Anto Aravinth, Srikanth Machiraju
+2025-09-07 20:36:44,045 - INFO - Moved: Beginning Functional Javascript_1.epub -> Programming/JavaScript
+2025-09-07 20:36:44,045 - INFO - Processing: Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library)_1.pdf
+2025-09-07 20:36:44,056 - INFO - Moved: Audel Carpenters And Builders Layout Foundation And Framing (Michele Audin) (Z-Library)_1.pdf -> Design/Graphic Design
+2025-09-07 20:36:44,057 - INFO - Processing: c++ - Template detects if T is pointer or class - Stack Overflow_1.pdf
+2025-09-07 20:36:44,058 - INFO - Attempting online lookup for: c++ - Template detects if T is pointer or class - Stack Overflow_1.pdf
+2025-09-07 20:36:44,058 - INFO - Looking up book: c++ Template detects if T is pointer or class Stack Overflow 1
+2025-09-07 20:36:45,668 - INFO - Looking up book: c++ Template detects if T is pointer or class Stack Overflow 1
+2025-09-07 20:36:47,542 - INFO - Moved: c++ - Template detects if T is pointer or class - Stack Overflow_1.pdf -> Uncategorized
+2025-09-07 20:36:47,543 - INFO - Processing: dokumen.pub_c20-for-programmers-3rd-edition-9780136905776-0136905691_1_1.epub
+2025-09-07 20:36:47,558 - INFO - Attempting online lookup for: dokumen.pub_c20-for-programmers-3rd-edition-9780136905776-0136905691_1_1.epub
+2025-09-07 20:36:47,558 - INFO - Looking up book: dokumen pub c20 for programmers 3rd edition 6 91 1 1
+2025-09-07 20:36:49,560 - INFO - Looking up book: dokumen pub c20 for programmers 3rd edition 6 91 1 1
+2025-09-07 20:36:51,541 - INFO - Moved: dokumen.pub_c20-for-programmers-3rd-edition-9780136905776-0136905691_1_1.epub -> Uncategorized
+2025-09-07 20:36:51,542 - INFO - Processing: WF-PDF-HOW-TO-BUILD-AN-OUTDOOR-AVIARY_1_1.pdf
+2025-09-07 20:36:51,544 - INFO - Moved: WF-PDF-HOW-TO-BUILD-AN-OUTDOOR-AVIARY_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:51,544 - INFO - Processing: codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs_1.pdf
+2025-09-07 20:36:51,545 - INFO - Moved: codeandpepper.com-Simple Context Passing With AsyncLocalStorage in Nodejs_1.pdf -> Programming/General
+2025-09-07 20:36:51,546 - INFO - Processing: Advanced API Security_1_1.pdf
+2025-09-07 20:36:51,561 - INFO - Moved: Advanced API Security_1_1.pdf -> Programming/API
+2025-09-07 20:36:51,562 - INFO - Processing: Basic Pharmacokinetics and Pharmacodynamics An Integrated Textbook and Computer Simulations (Sara E. Rosenbaum) (Z-Library)_1_1.pdf
+2025-09-07 20:36:51,591 - INFO - Moved: Basic Pharmacokinetics and Pharmacodynamics An Integrated Textbook and Computer Simulations (Sara E. Rosenbaum) (Z-Library)_1_1.pdf -> Reference/Textbooks
+2025-09-07 20:36:51,592 - INFO - Processing: Audel Carpenters and Builders Math, Plans, and Specifications, All New 7th Edition (Audel Technical Trades Series, Volume 23) (Mark Richard Miller, Rex Miller) (Z-Library)_1_1.pdf
+2025-09-07 20:36:51,599 - INFO - Moved: Audel Carpenters and Builders Math, Plans, and Specifications, All New 7th Edition (Audel Technical Trades Series, Volume 23) (Mark Richard Miller, Rex Miller) (Z-Library)_1_1.pdf -> Mathematics/General
+2025-09-07 20:36:51,599 - INFO - Processing: CplusplusConcurrencyInAction_PracticalMultithreading_1_1.pdf
+2025-09-07 20:36:51,604 - INFO - Attempting online lookup for: CplusplusConcurrencyInAction_PracticalMultithreading_1_1.pdf
+2025-09-07 20:36:51,604 - INFO - Looking up book: CplusplusConcurrencyInAction PracticalMultithreading 1 1
+2025-09-07 20:36:53,517 - INFO - Looking up book: CplusplusConcurrencyInAction PracticalMultithreading 1 1
+2025-09-07 20:36:55,520 - INFO - Moved: CplusplusConcurrencyInAction_PracticalMultithreading_1_1.pdf -> Uncategorized
+2025-09-07 20:36:55,520 - INFO - Processing: software installation - Sketchup was unable to initialize OpenGL - Ask Ubuntu_1_1.pdf
+2025-09-07 20:36:55,522 - INFO - Moved: software installation - Sketchup was unable to initialize OpenGL - Ask Ubuntu_1_1.pdf -> Programming/Game Development
+2025-09-07 20:36:55,523 - INFO - Processing: Addison Wesley - Design Patterns Explained (2001)_1_1.pdf
+2025-09-07 20:36:55,534 - INFO - Moved: Addison Wesley - Design Patterns Explained (2001)_1_1.pdf -> Programming/Design Patterns
+2025-09-07 20:36:55,535 - INFO - Processing: Estimated Comparative Daily Dosages for Inhaled Corticosteroids_1_1.pdf
+2025-09-07 20:36:55,535 - INFO - Attempting online lookup for: Estimated Comparative Daily Dosages for Inhaled Corticosteroids_1_1.pdf
+2025-09-07 20:36:55,536 - INFO - Looking up book: Estimated Comparative Daily Dosages for Inhaled Corticosteroids 1 1
+2025-09-07 20:36:56,928 - INFO - Found book info via Google Books: Inhaled Steroids in Asthma
+2025-09-07 20:36:56,929 - INFO - Looking up book: Estimated Comparative Daily Dosages for Inhaled Corticosteroids 1 1
+2025-09-07 20:36:57,905 - INFO - Found book info via Google Books: Inhaled Steroids in Asthma
+2025-09-07 20:36:57,906 - INFO - Moved: Estimated Comparative Daily Dosages for Inhaled Corticosteroids_1_1.pdf -> Uncategorized
+2025-09-07 20:36:57,907 - INFO - Processing: How to Think About Algorithms (Jeff Edmonds) (Z-Library)_1_1.pdf
+2025-09-07 20:36:57,914 - INFO - Moved: How to Think About Algorithms (Jeff Edmonds) (Z-Library)_1_1.pdf -> Programming/Data Structures & Algorithms
+2025-09-07 20:36:57,915 - INFO - Processing: 1-How-To-Build-An-Aviary_1_1.pdf
+2025-09-07 20:36:57,917 - INFO - Moved: 1-How-To-Build-An-Aviary_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:57,917 - INFO - Processing: Visual Mnemonics Pharmacology (Dr. Nazmul Alam) (Z-Library)_1_1.pdf
+2025-09-07 20:36:57,932 - INFO - Moved: Visual Mnemonics Pharmacology (Dr. Nazmul Alam) (Z-Library)_1_1.pdf -> Science/Medicine
+2025-09-07 20:36:57,932 - INFO - Processing: BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library)_1_1.pdf
+2025-09-07 20:36:58,486 - INFO - Moved: BSAVA Manual of Small Animal Dermatology, Second Edition (Aiden P. Foster, Carol S. Foil) (Z-Library)_1_1.pdf -> Reference/Manuals
+2025-09-07 20:36:58,487 - INFO - Processing: 9781788993197-LEARNING_LINUX_SHELL_SCRIPTING_SECOND_EDITION_1_1.pdf
+2025-09-07 20:36:58,495 - INFO - Moved: 9781788993197-LEARNING_LINUX_SHELL_SCRIPTING_SECOND_EDITION_1_1.pdf -> Design/General
+2025-09-07 20:36:58,496 - INFO - Processing: avianmedicinepri0000unse_1_1.pdf
+2025-09-07 20:36:58,587 - INFO - Attempting online lookup for: avianmedicinepri0000unse_1_1.pdf
+2025-09-07 20:36:58,587 - INFO - Looking up book: avianmedicinepriunse 1 1
+2025-09-07 20:36:59,629 - INFO - Looking up book: avianmedicinepriunse 1 1
+2025-09-07 20:37:01,724 - INFO - Moved: avianmedicinepri0000unse_1_1.pdf -> Uncategorized
+2025-09-07 20:37:01,726 - INFO - Processing: Aviary Const&Mgmt RCristo 2004_1_1.pdf
+2025-09-07 20:37:01,728 - INFO - Attempting online lookup for: Aviary Const&Mgmt RCristo 2004_1_1.pdf
+2025-09-07 20:37:01,728 - INFO - Looking up book: Aviary Const&Mgmt RCristo 1 1
+2025-09-07 20:37:03,636 - INFO - Looking up book: Aviary Const&Mgmt RCristo 1 1
+2025-09-07 20:37:05,642 - INFO - Moved: Aviary Const&Mgmt RCristo 2004_1_1.pdf -> Uncategorized
+2025-09-07 20:37:05,643 - INFO - Processing: Modern Operating Systems Global Edition (Bos Tanenbaum) (Z-Library)_1_1.pdf
+2025-09-07 20:37:05,653 - INFO - Moved: Modern Operating Systems Global Edition (Bos Tanenbaum) (Z-Library)_1_1.pdf -> Science/Computer Science
+2025-09-07 20:37:05,653 - INFO - Processing: Clinical Avian Medicine, Volumes 1  2 (Greg J. Harrison, Teresa L. Lightfoot) (Z-Library)_1_1.pdf
+2025-09-07 20:37:05,769 - INFO - Moved: Clinical Avian Medicine, Volumes 1  2 (Greg J. Harrison, Teresa L. Lightfoot) (Z-Library)_1_1.pdf -> Science/Veterinary Science
+2025-09-07 20:37:05,770 - INFO - Processing: c++ for lazy programmers_1_1.epub
+2025-09-07 20:37:05,780 - INFO - Attempting online lookup for: c++ for lazy programmers_1_1.epub
+2025-09-07 20:37:05,780 - INFO - Looking up book: c++ for lazy programmers 1 1
+2025-09-07 20:37:07,127 - INFO - Found book info via Google Books: C++ for Lazy Programmers
+2025-09-07 20:37:07,127 - INFO - Online lookup suggested category: Programming/General
+2025-09-07 20:37:07,128 - INFO -   Online info: C++ for Lazy Programmers by Will Briggs
+2025-09-07 20:37:07,142 - INFO - Moved: c++ for lazy programmers_1_1.epub -> Programming/General
+2025-09-07 20:37:07,143 - INFO - Processing: Veterinary Diagnostic Imaging Birds, Exotic Pets and Wildlife (Charles S. Farrow DVM) (Z-Library)_1_1.pdf
+2025-09-07 20:37:07,203 - INFO - Moved: Veterinary Diagnostic Imaging Birds, Exotic Pets and Wildlife (Charles S. Farrow DVM) (Z-Library)_1_1.pdf -> Science/Veterinary Science
+2025-09-07 20:37:07,204 - INFO - Processing: First Aid For Birds An Owners Guide to a Happy Healthy Pet (Julie Rach Mancini, Gary A. Gallerstein) (Z-Library)_1_1.pdf
+2025-09-07 20:37:07,235 - INFO - Moved: First Aid For Birds An Owners Guide to a Happy Healthy Pet (Julie Rach Mancini, Gary A. Gallerstein) (Z-Library)_1_1.pdf -> Reference/Manuals
+2025-09-07 20:37:07,236 - INFO - Processing: Discovering Modern C++ - Peter Gottschling_1_1.pdf
+2025-09-07 20:37:07,275 - INFO - Moved: Discovering Modern C++ - Peter Gottschling_1_1.pdf -> Programming/C++
+2025-09-07 20:37:07,276 - INFO - Processing: [MS-SMB2]_1_1.pdf
+2025-09-07 20:37:07,284 - INFO - Attempting online lookup for: [MS-SMB2]_1_1.pdf
+2025-09-07 20:37:07,284 - INFO - Looking up book: 1 1
+2025-09-07 20:37:07,949 - INFO - Found book info via Google Books: 1 + 1 = 1
+2025-09-07 20:37:07,949 - INFO - Online lookup suggested category: Non-Fiction/Religion & Spirituality
+2025-09-07 20:37:07,950 - INFO -   Online info: 1 + 1 = 1 by E. Dale Dickson
+2025-09-07 20:37:07,958 - INFO - Moved: [MS-SMB2]_1_1.pdf -> Non-Fiction/Religion & Spirituality
+2025-09-07 20:37:07,958 - INFO - Processing: 1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}_1.pdf
+2025-09-07 20:37:07,978 - INFO - Moved: 1484273540 Pro Go; The Complete Guide to Programming Reliable and Efficient Software using Golang [Freeman 2022] {160668B4}_1.pdf -> Programming/R
+2025-09-07 20:37:07,978 - INFO - Processing: Effective_Modern_C___1_1.pdf
+2025-09-07 20:37:07,982 - INFO - Attempting online lookup for: Effective_Modern_C___1_1.pdf
+2025-09-07 20:37:07,982 - INFO - Looking up book: Effective Modern C 1 1
+2025-09-07 20:37:09,149 - INFO - Found book info via Google Books: Modern Reports; Or, Select Cases Adjudged in the Courts of King's Bench, Chancery, Common Pleas, and Exchequer ...
+2025-09-07 20:37:09,149 - INFO - Looking up book: Effective Modern C 1 1
+2025-09-07 20:37:10,025 - INFO - Found book info via Google Books: Modern Reports; Or, Select Cases Adjudged in the Courts of King's Bench, Chancery, Common Pleas, and Exchequer ...
+2025-09-07 20:37:10,030 - INFO - Moved: Effective_Modern_C___1_1.pdf -> Uncategorized
+2025-09-07 20:37:10,031 - INFO - Processing: bok_978-1-4842-7295-4_1_1.pdf
+2025-09-07 20:37:10,034 - INFO - Attempting online lookup for: bok_978-1-4842-7295-4_1_1.pdf
+2025-09-07 20:37:10,034 - INFO - Looking up book: bok 978 1 4 1 1
+2025-09-07 20:37:11,091 - INFO - Found book info via Google Books: Book catalog of the Library and Information Services Division
+2025-09-07 20:37:11,091 - INFO - Looking up book: bok 978 1 4 1 1
+2025-09-07 20:37:12,091 - INFO - Found book info via Google Books: Book catalog of the Library and Information Services Division
+2025-09-07 20:37:12,095 - INFO - Moved: bok_978-1-4842-7295-4_1_1.pdf -> Uncategorized
+2025-09-07 20:37:12,098 - INFO - Organization complete!
+2025-09-07 20:50:30,562 - INFO - Starting file reset operation...
+2025-09-07 20:50:30,563 - INFO - Found 67 files to reset
+2025-09-07 20:50:30,567 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/API
+2025-09-07 20:50:30,568 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Go
+2025-09-07 20:50:30,568 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/C++
+2025-09-07 20:50:30,568 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Design Patterns
+2025-09-07 20:50:30,568 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/General
+2025-09-07 20:50:30,569 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/R
+2025-09-07 20:50:30,569 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Game Development
+2025-09-07 20:50:30,569 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Data Structures & Algorithms
+2025-09-07 20:50:30,570 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Shell/Bash
+2025-09-07 20:50:30,570 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Shell
+2025-09-07 20:50:30,571 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/JavaScript
+2025-09-07 20:50:30,571 - INFO - Removed empty directory: /home/jason/TestBooks/Programming/Python
+2025-09-07 20:50:30,571 - INFO - Removed empty directory: /home/jason/TestBooks/Programming
+2025-09-07 20:50:30,571 - INFO - Removed empty directory: /home/jason/TestBooks/Science/Veterinary Science
+2025-09-07 20:50:30,571 - INFO - Removed empty directory: /home/jason/TestBooks/Science/Computer Science
+2025-09-07 20:50:30,572 - INFO - Removed empty directory: /home/jason/TestBooks/Science/General
+2025-09-07 20:50:30,572 - INFO - Removed empty directory: /home/jason/TestBooks/Science/Medicine
+2025-09-07 20:50:30,572 - INFO - Removed empty directory: /home/jason/TestBooks/Science
+2025-09-07 20:50:30,573 - INFO - Removed empty directory: /home/jason/TestBooks/Mathematics/General
+2025-09-07 20:50:30,573 - INFO - Removed empty directory: /home/jason/TestBooks/Mathematics
+2025-09-07 20:50:30,573 - INFO - Removed empty directory: /home/jason/TestBooks/Design/General
+2025-09-07 20:50:30,573 - INFO - Removed empty directory: /home/jason/TestBooks/Design/Graphic Design
+2025-09-07 20:50:30,573 - INFO - Removed empty directory: /home/jason/TestBooks/Design
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Uncategorized
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/Textbooks
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/Manuals
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Reference/General
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Reference
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction/Religion & Spirituality
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction/History
+2025-09-07 20:50:30,574 - INFO - Removed empty directory: /home/jason/TestBooks/Non-Fiction
+2025-09-07 20:50:30,575 - INFO - Reset completed: 67 files moved, 0 errors
+2025-09-08 07:52:31,209 - INFO - Created new category: Construction/Outdoor Projects
